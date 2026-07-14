@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tv_admin_user"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="User: Budi"
+            android:textStyle="bold"
+            android:textColor="#1565C0"/>
+
+        <TextView
+            android:id="@+id/tv_admin_pc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PC: Lab A-01"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/tv_admin_keperluan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Keperluan: Tugas Akhir"
+            android:textSize="13sp"
+            android:layout_marginTop="4dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp"
+            android:gravity="end">
+
+            <Button
+                android:id="@+id/btn_reject"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tolak"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:textColor="#F44336"/>
+
+            <Button
+                android:id="@+id/btn_finish"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Selesai"
+                android:backgroundTint="#1565C0"
+                android:layout_marginStart="8dp"
+                android:visibility="gone"/>
+
+            <Button
+                android:id="@+id/btn_approve"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Setujui"
+                android:backgroundTint="#4CAF50"
+                android:layout_marginStart="8dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

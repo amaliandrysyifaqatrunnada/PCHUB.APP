@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "107884708283",
+    "project_id": "pc-hub-9d5df",
+    "storage_bucket": "pc-hub-9d5df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:107884708283:android:6d4d8e27ad4d4e7892849e",
+        "android_client_info": {
+          "package_name": "com.example.pchub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCByNfmX6jppGQ60_o6dqIFa_feBCCj3_E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

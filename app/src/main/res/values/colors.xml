@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Warna Blue PC dari Logo -->
+    <color name="primary">#0033FF</color>
+    <color name="primary_dark">#0026C2</color>
+    <color name="accent">#FF0000</color> <!-- Warna merah dari EST 2026 -->
+    <color name="bg_light">#EAE9E4</color> <!-- Warna abu-abu logo -->
+</resources>
